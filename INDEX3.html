@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página con Mapa, Paginación y Contador de Visitas</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0; padding: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #0078ff;
+            padding: 15px;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            padding: 20px;
+        }
+        /* Paginación */
+        .pagination {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .pagination button {
+            padding: 10px 20px;
+            margin: 5px;
+            border: none;
+            background: #0078ff;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        .pagination button:hover {
+            background: #005fcc;
+        }
+        /* Secciones */
+        .page {
+            display: none;
+            animation: fade 0.4s ease-in-out;
+        }
+        @keyframes fade {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Página con Mapa, Paginación y Contador de Visitas</h1>
+</header>
+
+<div class="container">
+
+    <!-- Contador de Visitas -->
+    <p><strong>Visitas a esta página:</strong> <span id="contador"></span></p>
+
+    <!-- Página 1 -->
+    <div class="page" id="page1">
+        <h2>Página 1</h2>
+        <p>Bienvenido a la primera página.</p>
+    </div>
+
+    <!-- Página 2 -->
+    <div class="page" id="page2">
+        <h2>Página 2</h2>
+        <p>Aquí puedes ver el mapa:</p>
+
+        <!-- MAPA -->
+        <iframe
+            src="https://goo.gl/maps/Kq1xNKEgmi6UaUKB8"
+            width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Página 3 -->
+    <div class="page" id="page3">
+        <h2>Página 3</h2>
+        <p>Gracias por visitar la página.</p>
+    </div>
+
+    <!-- Botones de paginación -->
+    <div class="pagination">
+        <button onclick="showPage(1)">1</button>
+        <button onclick="showPage(2)">2</button>
+        <button onclick="showPage(3)">3</button>
+    </div>
+</div>
+
+<script>
+    // --- CONTADOR DE VISITAS ---
+    let visitas = localStorage.getItem("contadorVisitas");
+    if (!visitas) visitas = 0;
+    visitas++;
+    localStorage.setItem("contadorVisitas", visitas);
+    document.getElementById("contador").textContent = visitas;
+
+    // --- PAGINACIÓN ---
+    function showPage(num) {
+        let pages = document.querySelectorAll(".page");
+        pages.forEach(p => p.style.display = "none");
+        document.getElementById("page" + num).style.display = "block";
+    }
+    // Mostrar la primera página por defecto
+    showPage(1);
+</script>
+
+</body>
+</html>

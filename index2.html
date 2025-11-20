@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú – Recreo Familiar LOS TRONQUITOS</title>
+
+<!-- Fuente elegante -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #f4f4f4;
+        font-family: 'Poppins', sans-serif;
+        overflow-x: hidden;
+    }
+
+    header {
+        background: #1a1a1a;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        font-size: 32px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    /* CONTENEDOR PRINCIPAL */
+    .section-title {
+        text-align: center;
+        margin: 35px 0 15px;
+        font-size: 28px;
+        font-weight: 700;
+        color: #333;
+    }
+
+    .menu-grid {
+        width: 95%;
+        max-width: 1600px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 20px;
+        padding-bottom: 40px;
+    }
+
+    /* TARJETAS DE MENÚ */
+    .card {
+        background: #ffffff;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+    }
+
+    .card-img {
+        width: 100%;
+        height: 200px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #000;
+    }
+
+    .card-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform .4s ease;
+    }
+
+    .card:hover img {
+        transform: scale(1.15);
+    }
+
+    .card-info {
+        padding: 15px;
+        text-align: center;
+    }
+
+    .card-info h3 {
+        font-size: 20px;
+        margin-bottom: 8px;
+        color: #222;
+        font-weight: 600;
+    }
+
+    .price {
+        font-size: 18px;
+        font-weight: 700;
+        color: #d19e00;
+    }
+</style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">INICIO</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index2.html">MENU</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">DIRECCION</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<header>RECREO FAMILIAR – LOS TRONQUITOS</header>
+
+<h2 class="section-title">Comidas</h2>
+
+<div class="menu-grid">
+
+    <div class="card">
+        <div class="card-img"><img src="img/ff1.jpg"></div>
+        <div class="card-info"><h3> CHICHARRON DE CERDO </h3><div class="price">35 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/f1.png"></div>
+        <div class="card-info"><h3>DESAYUNO YUNGUEñO</h3><div class="price">15 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/f2.jpg"></div>
+        <div class="card-info"><h3>TUYU TUYU</h3><div class="price">48 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/f3.jpg"></div>
+        <div class="card-info"><h3>ESCAVECHE DE POLLO CRIOLLO</h3><div class="price">25 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/g1.jpg"></div>
+        <div class="card-info"><h3>LECHON</h3><div class="price">30 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/g2.jpg"></div>
+        <div class="card-info"><h3>PESCADO</h3><div class="price">40 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/g3.jpg"></div>
+        <div class="card-info"><h3>PLANCHA</h3><div class="price">10 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/g4.jpg"></div>
+        <div class="card-info"><h3>WATIA</h3><div class="price">12 Bs</div></div>
+    </div>
+
+</div>
+
+
+
+<!-- =============================
+       SECCIÓN BEBIDAS
+============================= -->
+<h2 class="section-title">Bebidas</h2>
+
+<div class="menu-grid">
+
+    <div class="card">
+        <div class="card-img"><img src="img/COPO.jpeg"></div>
+        <div class="card-info"><h3>COPOAZU</h3><div class="price">8 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/MAJO.jpeg"></div>
+        <div class="card-info"><h3>MAJO</h3><div class="price">12 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/LIMO.jpg"></div>
+        <div class="card-info"><h3>LIMONADA</h3><div class="price">6 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/GASEOSA.jpeg"></div>
+        <div class="card-info"><h3>GASEOSAS</h3><div class="price">12Bs</div></div>
+    </div>
+
+</div>
+
+
+
+<!-- =============================
+       SECCIÓN POSTRES
+============================= -->
+<h2 class="section-title"> Postres</h2>
+
+<div class="menu-grid">
+
+    <div class="card">
+        <div class="card-img"><img src="img/J1.jpeg"></div>
+        <div class="card-info"><h3>Helado DE COPOAZU</h3><div class="price">10 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/J2.jpg"></div>
+        <div class="card-info"><h3>HELADO DE MANGO</h3><div class="price">8 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/J3.jpeg"></div>
+        <div class="card-info"><h3>COCO</h3><div class="price">5 Bs</div></div>
+    </div>
+
+    <div class="card">
+        <div class="card-img"><img src="img/J4.jpg"></div>
+        <div class="card-info"><h3>PLATANO</h3><div class="price">2 Bs</div></div>
+    </div>
+
+</div>
+<!-- =============================
+     CONTADOR DE VISITAS
+============================= -->
+<div style="text-align:center; margin: 40px 0; font-size: 18px; color: #444;">
+    <p>Visitas a esta página: <span id="visit-count">0</span></p>
+</div>
+
+<script>
+    // Simulación de contador con almacenamiento local
+    let count = localStorage.getItem('visitCount') || 0;
+    count++;
+    localStorage.setItem('visitCount', count);
+    document.getElementById('visit-count').textContent = count;
+</script>
+
+<!-- =============================
+     UBICACIÓN EN GOOGLE MAPS
+============================= -->
+<h2 class="section-title">¿Dónde estamos?</h2>
+<div style="display: flex; justify-content: center; padding-bottom: 40px;">
+    <iframe 
+        src="https://www.google.com/maps/place/Caranavi/@-15.8331305,-67.5839641,14z/data=!3m1!4b1!4m6!3m5!1s0x915f8fd2db5cf1c7:0x8de6de1540914fc3!8m2!3d-15.8334406!4d-67.5632746!16zL20vMDhuYjJ6?entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" 
+        width="90%" 
+        height="400" 
+        style="border:0; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);" 
+        allowfullscreen="" 
+        loading="lazy" 
+        referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+</div>
+
+</body>
+</html>
+
